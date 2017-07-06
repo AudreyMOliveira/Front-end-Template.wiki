@@ -40,6 +40,5 @@ Para criar uma nova tela, devemos:
 
 Neste trecho de código são criados os componentes mínimos da página. O título, os botões que anteriormente faziam parte da div footer, e uma tela em branco. 
 
-- O Titulo da pagina deve estar dentro do h1.
-- Colocar os botões da página em torno da div  class="breadcrumb"
--
+* O Titulo da pagina deve estar dentro do h1.
+* Colocar os botões da página em torno da div  class="breadcrumb"
